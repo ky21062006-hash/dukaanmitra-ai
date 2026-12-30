@@ -1,0 +1,14 @@
+{
+  "name": "DukaanMitra AI",
+  "short_name": "DukaanMitra",
+  "id": "./",
+  "description": "A simple business helper for small businesses.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f8fd",
+  "theme_color": "#123b75",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

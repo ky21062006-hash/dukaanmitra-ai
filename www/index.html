@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#123b75" />
+  <meta name="description" content="DukaanMitra AI helps small businesses draft customer messages, product descriptions and practical business ideas." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>DukaanMitra AI — Your Smart Business Saathi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">D</div>
+        <div><strong>DukaanMitra</strong><small>AI BUSINESS SAATHI</small></div>
+      </div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav>
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-item" data-view="assistant"><span>✦</span> AI Assistant</button>
+        <button class="nav-item" data-view="catalog"><span>▤</span> Product list</button>
+        <button class="nav-item" data-view="ideas"><span>✎</span> Business ideas</button>
+      </nav>
+      <div class="sidebar-note">
+        <div class="note-icon">✦</div>
+        <strong>Small business. Smart moves.</strong>
+        <p>Your everyday helper for messages, products and customer communication.</p>
+      </div>
+      <div class="sidebar-footer">V1.0 · Demo workspace</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><div class="brand-mark">D</div><strong>DukaanMitra AI</strong></div>
+        <div class="topbar-spacer"></div>
+        <label class="language-label" for="languageSelect">Language</label>
+        <select id="languageSelect" aria-label="Choose language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="mr">मराठी</option>
+        </select>
+        <button class="profile-trigger" id="profileTrigger" type="button" aria-label="Open profile">
+          <span class="avatar" id="topAvatar">DM</span>
+          <span class="top-profile-name" id="topProfileName">My profile</span>
+          <span class="profile-chevron">⌄</span>
+        </button>
+      </header>
+
+      <section id="dashboardView" class="view active-view">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow" id="todayLabel">YOUR BUSINESS WORKSPACE</div>
+            <h1 id="welcomeTitle">Make your business day easier.</h1>
+            <p class="muted" id="welcomeSubtitle">One simple place for customer messages, product notes and fresh ideas.</p>
+          </div>
+          <div class="welcome-art"><div class="art-orbit">✦</div><div class="art-card">DM<span>AI</span></div></div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon blue">✦</div><div><span class="stat-label" id="stat1Label">AI tools</span><strong>4</strong><small id="stat1Sub">Ready to try</small></div></article>
+          <article class="stat-card"><div class="stat-icon violet">▤</div><div><span class="stat-label" id="stat2Label">Sample products</span><strong id="productCount">3</strong><small id="stat2Sub">In your demo list</small></div></article>
+          <article class="stat-card"><div class="stat-icon mint">◷</div><div><span class="stat-label" id="stat3Label">Your time</span><strong>More</strong><small id="stat3Sub">For customers</small></div></article>
+        </div>
+
+        <div class="section-heading"><div><div class="eyebrow">GET STARTED</div><h2 id="quickTitle">What would you like to do?</h2></div><span class="soft-pill">Simple · Fast · Helpful</span></div>
+        <div class="action-grid">
+          <button class="action-card" data-action="message"><span class="action-symbol">✉</span><strong id="actionMessage">Create a customer message</strong><small id="actionMessageSub">Offers, updates and greetings</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-action="reply"><span class="action-symbol purple">↩</span><strong id="actionReply">Draft a customer reply</strong><small id="actionReplySub">Polite and clear responses</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-action="product"><span class="action-symbol green">▤</span><strong id="actionProduct">Write a product description</strong><small id="actionProductSub">Make product details easy to read</small><span class="card-arrow">↗</span></button>
+          <button class="action-card" data-action="idea"><span class="action-symbol orange">✧</span><strong id="actionIdea">Get business ideas</strong><small id="actionIdeaSub">Simple ways to serve customers</small><span class="card-arrow">↗</span></button>
+        </div>
+
+        <div class="bottom-grid">
+          <article class="panel">
+            <div class="panel-heading"><div><div class="eyebrow">YOUR BUSINESS</div><h3 id="profileTitle">Set up your workspace</h3></div><span class="panel-emoji">🏪</span></div>
+            <label class="field-label" for="businessName" id="businessNameLabel">Business name</label>
+            <input id="businessName" type="text" placeholder="e.g. Sunrise General Store" maxlength="60" />
+            <label class="field-label" for="businessType" id="businessTypeLabel">Business type</label>
+            <select id="businessType">
+              <option value="General store">General store</option><option value="Clothing shop">Clothing shop</option><option value="Food business">Food business</option><option value="Home business">Home business</option><option value="Repair / service">Repair / service</option><option value="Other small business">Other small business</option>
+            </select>
+            <button class="primary-btn compact" id="saveProfile">Save workspace</button>
+            <p class="tiny muted" id="localNote">Demo data stays in this browser only.</p>
+          </article>
+          <article class="panel tip-panel">
+            <div class="eyebrow">A SMART START</div><h3 id="tipTitle">Start with one customer need.</h3>
+            <p id="tipText">Try writing a clear offer or answering a common customer question. Keep it honest, useful and easy to understand.</p>
+            <div class="tip-footer"><span>✦</span><span id="tipFooter">Your business voice matters.</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="assistantView" class="view">
+        <div class="page-intro"><div class="eyebrow">YOUR EVERYDAY HELPER</div><h1 id="assistantTitle">AI Assistant</h1><p class="muted" id="assistantSubtitle">Create a useful first draft. Review it before sharing.</p></div>
+        <div class="assistant-layout">
+          <article class="panel assistant-form">
+            <label class="field-label" for="toolType" id="taskLabel">What do you need?</label>
+            <select id="toolType"><option value="message">Customer offer message</option><option value="reply">Customer reply</option><option value="product">Product description</option><option value="idea">Business improvement ideas</option></select>
+            <label class="field-label" for="details" id="detailsLabel">Tell us a little about it</label>
+            <textarea id="details" rows="5" placeholder="Example: Weekend offer on cotton shirts, 10% off until Sunday."></textarea>
+            <div class="voice-row"><button class="secondary-btn" id="voiceBtn">🎙 Speak instead</button><span class="tiny muted" id="voiceStatus">Voice input depends on browser support.</span></div>
+            <button class="primary-btn" id="generateBtn">✦ Create draft</button>
+            <p class="tiny muted" id="demoDisclaimer">This V1.0 uses sample writing logic, not a live AI service. Check details before sending.</p>
+          </article>
+          <article class="panel result-panel">
+            <div class="result-top"><div><div class="eyebrow">YOUR DRAFT</div><h3 id="resultTitle">Your result will appear here</h3></div><span class="result-spark">✦</span></div>
+            <div id="resultOutput" class="result-output empty-result">Choose a task, add a few details, then select “Create draft”.</div>
+            <div class="result-actions"><button class="secondary-btn" id="copyBtn" disabled>Copy text</button><button class="secondary-btn" id="speakBtn" disabled>🔊 Read aloud</button></div>
+            <p class="tiny muted" id="reviewNote">Please review names, prices, dates and promises before sharing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="catalogView" class="view">
+        <div class="page-intro"><div class="eyebrow">KEEP DETAILS HANDY</div><h1 id="catalogTitle">Product list</h1><p class="muted" id="catalogSubtitle">Add sample products to help create clearer descriptions.</p></div>
+        <article class="panel">
+          <div class="catalog-form"><div><label class="field-label" for="productName">Product / service name</label><input id="productName" placeholder="e.g. Cotton shirt" maxlength="80"/></div><div><label class="field-label" for="productPrice">Price (₹)</label><input id="productPrice" type="number" min="0" step="0.01" placeholder="499"/></div><button class="primary-btn" id="addProduct">Add item</button></div>
+          <div class="table-wrap"><table><thead><tr><th>Product / service</th><th>Price</th><th>Action</th></tr></thead><tbody id="productTable"></tbody></table></div>
+          <p class="tiny muted" id="catalogNote">Use sample details only. Do not add customer personal information.</p>
+        </article>
+      </section>
+
+      <section id="ideasView" class="view">
+        <div class="page-intro"><div class="eyebrow">SMALL STEPS, BETTER SERVICE</div><h1 id="ideasTitle">Business ideas</h1><p class="muted" id="ideasSubtitle">Practical prompts to help you think about your customers.</p></div>
+        <div class="ideas-grid" id="ideasGrid"></div>
+      </section>
+
+      <footer class="main-footer">DukaanMitra AI is an independent demo tool. Not affiliated with any government or payment service.</footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="profileModal" aria-hidden="true">
+    <section class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+      <button class="modal-close" id="closeProfile" type="button" aria-label="Close">×</button>
+      <div class="eyebrow">YOUR ACCOUNT</div>
+      <h2 id="profileModalTitle">Your profile</h2>
+      <div class="profile-photo-row">
+        <div class="profile-photo-preview" id="profilePhotoPreview">DM</div>
+        <div>
+          <strong>Profile photo</strong>
+          <p class="tiny muted">Choose a photo from your device (up to 2 MB).</p>
+          <label class="secondary-btn upload-label" for="profilePhoto">Choose photo</label>
+          <input id="profilePhoto" type="file" accept="image/*" hidden />
+        </div>
+      </div>
+      <label class="field-label" for="profileName">Your name</label>
+      <input id="profileName" type="text" maxlength="50" placeholder="Enter your name" />
+      <p class="tiny muted">This demo profile is saved only in this browser on this device. It does not create an online account.</p>
+      <div class="modal-actions">
+        <button class="secondary-btn" id="clearProfilePhoto" type="button">Remove photo</button>
+        <button class="primary-btn" id="saveUserProfile" type="button">Save profile</button>
+      </div>
+      <p class="tiny profile-message" id="profileMessage" aria-live="polite"></p>
+    </section>
+  </div>
+  <script src="script.js"></script>
+  <script src="register-sw.js"></script>
+</body>
+</html>
